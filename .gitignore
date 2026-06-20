@@ -1,0 +1,8 @@
+# IntelliJ IDEA
+.idea/
+
+# Compiled classes
+out/
+
+# Module files
+*.iml
